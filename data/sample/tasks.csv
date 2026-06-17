@@ -1,0 +1,5 @@
+task_id,project_id,task_title,task_status,priority_level,due_on
+1001,101,Refine backlog filters,in_progress,high,2026-06-18
+1002,101,Fix board swimlanes,todo,medium,2026-06-21
+1003,102,Rebuild retention query,blocked,high,2026-06-17
+1004,102,Validate event taxonomy,done,medium,2026-06-12

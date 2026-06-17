@@ -1,0 +1,4 @@
+project_id,project_name,project_status,starts_on,due_on
+101,Task board redesign,active,2026-06-01,2026-06-30
+102,Usage analytics cleanup,active,2026-06-05,2026-07-10
+103,Billing sync review,planning,2026-06-20,2026-07-25
